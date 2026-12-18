@@ -1,0 +1,20 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# Personal data must never be committed. Real data lives in ~/CareerEngineData,
+# but these patterns are a safety net in case a database lands in the repo.
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+
+# Private-term list for redaction lives in the data dir; never commit a copy
+private_terms.json

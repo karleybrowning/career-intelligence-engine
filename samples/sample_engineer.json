@@ -1,0 +1,231 @@
+{
+  "documents": [
+    {
+      "title": "Sample resume (fictional)",
+      "doc_type": "resume",
+      "date": "2024-01",
+      "reliability": "high",
+      "source_path": "samples/not-a-real-file.pdf",
+      "evidence": [
+        {
+          "ref": "e_resume_fan",
+          "quote": "Designed a fan curve for a fanless-to-active cooling transition on a handheld device",
+          "location": "Experience, bullet 1"
+        },
+        {
+          "ref": "e_resume_py",
+          "quote": "Wrote Python scripts to parse thermal chamber logs and flag throttling events",
+          "location": "Experience, bullet 2"
+        }
+      ]
+    },
+    {
+      "title": "Sample project notes (fictional)",
+      "doc_type": "project_notes",
+      "date": "2023-09",
+      "reliability": "medium",
+      "notes": "Invented for tests.",
+      "evidence": [
+        {
+          "ref": "e_notes_cfd",
+          "quote": "Ran a CFD study of airflow over the heat sink; results matched bench data within 8%",
+          "location": "Week 3 notes"
+        },
+        {
+          "ref": "e_notes_ml",
+          "quote": "Took an online course on machine learning for hardware engineers; no production use yet",
+          "location": "Learning log"
+        }
+      ]
+    },
+    {
+      "title": "Sample private memo (fictional)",
+      "doc_type": "performance_review",
+      "date": "2023-12",
+      "reliability": "high",
+      "ai_allowed": false,
+      "notes": "Marked private: the assistant must not read this.",
+      "evidence": [
+        {
+          "ref": "e_private",
+          "quote": "Confidential rating discussion about thermal validation ownership",
+          "location": "Page 1"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "company": "Northwind Devices (fictional)",
+      "title": "Thermal Engineer",
+      "start_date": "2021-06",
+      "end_date": "2024-01",
+      "date_precision": "month",
+      "projects": [
+        {
+          "ref": "p_cooling",
+          "name": "Handheld active cooling",
+          "summary": "Moved a handheld product from passive to active cooling.",
+          "start_date": "2022",
+          "end_date": "2023",
+          "date_precision": "year",
+          "accomplishments": [
+            {
+              "statement": "Designed the fan curve for the handheld's active cooling system.",
+              "impact_type": "performance",
+              "support_strength": "strong",
+              "evidence": [
+                "e_resume_fan"
+              ],
+              "skills": [
+                "Thermal design"
+              ]
+            },
+            {
+              "statement": "Validated a CFD heat sink model against bench measurements.",
+              "metric_value": "within 8%",
+              "impact_type": "quality",
+              "support_strength": "strong",
+              "evidence": [
+                "e_notes_cfd"
+              ],
+              "skills": [
+                "CFD"
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "p_tooling",
+          "name": "Chamber log tooling",
+          "summary": "Automation for thermal chamber test data.",
+          "accomplishments": [
+            {
+              "statement": "Automated detection of throttling events in thermal chamber logs.",
+              "impact_type": "schedule",
+              "support_strength": "moderate",
+              "evidence": [
+                "e_resume_py"
+              ],
+              "skills": [
+                "Python"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Thermal design",
+      "category": "thermal",
+      "evidence": [
+        {
+          "evidence": "e_resume_fan",
+          "project": "p_cooling",
+          "experience_type": "hands_on",
+          "proficiency": 4,
+          "last_used": "2023"
+        }
+      ]
+    },
+    {
+      "name": "CFD",
+      "category": "thermal",
+      "evidence": [
+        {
+          "evidence": "e_notes_cfd",
+          "project": "p_cooling",
+          "experience_type": "hands_on",
+          "proficiency": 3,
+          "last_used": "2023"
+        }
+      ]
+    },
+    {
+      "name": "Python",
+      "category": "software",
+      "evidence": [
+        {
+          "evidence": "e_resume_py",
+          "project": "p_tooling",
+          "experience_type": "hands_on",
+          "proficiency": 3,
+          "last_used": "2023"
+        }
+      ]
+    },
+    {
+      "name": "Machine learning",
+      "category": "ai",
+      "evidence": [
+        {
+          "evidence": "e_notes_ml",
+          "experience_type": "developing",
+          "proficiency": 1,
+          "last_used": "2023"
+        }
+      ]
+    }
+  ],
+  "job_postings": [
+    {
+      "title": "AI Hardware Thermal Engineer (fictional posting)",
+      "company": "Example AI Systems",
+      "location": "Remote",
+      "url": "https://example.com/jobs/12345",
+      "source": "sample",
+      "posted_date": "2024-02-01",
+      "status": "saved",
+      "coverage_required": 0.75,
+      "coverage_preferred": 0.5,
+      "confidence": 0.6,
+      "description": "We are hiring a thermal engineer for AI accelerator servers. Required: CFD experience; liquid cooling design. Preferred: Python automation.",
+      "requirements": [
+        {
+          "text": "CFD experience for electronics cooling",
+          "kind": "required",
+          "match": {
+            "verdict": "strong",
+            "explanation": "CFD study validated against bench data.",
+            "evidence": [
+              "e_notes_cfd"
+            ]
+          }
+        },
+        {
+          "text": "Liquid cooling design",
+          "kind": "required",
+          "match": {
+            "verdict": "gap",
+            "explanation": "No document mentions liquid cooling."
+          }
+        },
+        {
+          "text": "Python automation of test data",
+          "kind": "preferred",
+          "match": {
+            "verdict": "strong",
+            "explanation": "Wrote log-parsing scripts.",
+            "evidence": [
+              "e_resume_py"
+            ]
+          }
+        }
+      ],
+      "resume": {
+        "file_path": "resumes/example-ai-systems.docx",
+        "bullets": [
+          {
+            "text": "Validated a CFD heat sink model against bench data within 8%.",
+            "rationale": "Directly answers the CFD requirement.",
+            "evidence": [
+              "e_notes_cfd"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
