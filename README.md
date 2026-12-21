@@ -117,3 +117,7 @@ estimate based on public Workday, Ashby and Greenhouse documentation.
 1. **Resume fit:** compare one chosen resume against a job's requirements, separately from the full evidence.
 2. **Resume generation:** tailored bullets, each citing its evidence.
 3. **More boards:** Workday-style career sites need a different approach and aren't covered yet.
+
+---
+
+Built by Karley Browning · [karleybrowning.io](https://karleybrowning.io)
