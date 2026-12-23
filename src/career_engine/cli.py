@@ -199,7 +199,10 @@ def cmd_ui(args) -> int:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="career", description="Career Intelligence Engine database tool")
+    from . import CREDIT, __version__
+    parser = argparse.ArgumentParser(prog="career", description="Career Intelligence Engine database tool",
+                                     epilog=CREDIT)
+    parser.add_argument("--version", action="version", version=f"career {__version__} · {CREDIT}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     sub.add_parser("init", help="create the database").set_defaults(func=cmd_init)

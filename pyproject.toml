@@ -3,9 +3,16 @@ name = "career-engine"
 version = "0.1.0"
 description = "Local career evidence database + CLI. The AI assistant does the thinking; this app stores it."
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Karley Browning" }]
 requires-python = ">=3.11"
 # The core app uses ONLY the Python standard library (sqlite3, argparse, json).
 dependencies = []
+
+[project.urls]
+Homepage = "https://karleybrowning.io"
+Repository = "https://github.com/karleybrowning/career-intelligence-engine"
 
 [project.optional-dependencies]
 # The local browser UI (career ui). Install with: uv sync --extra ui

@@ -1,5 +1,7 @@
 # Career Intelligence Engine
 
+**Created by [Karley Browning](https://karleybrowning.io)** · Apache 2.0 licensed: free to use, change and share, as long as the credit stays.
+
 A private, local database of everything you have done (documents, projects, skills, accomplishments), plus a job board that shows how well your **documented evidence** covers each job's requirements.
 
 **The app contains no AI and needs no API key.** An AI assistant in a chat session does the thinking (reading documents, analyzing job descriptions, writing resume bullets, finding jobs). It saves its work into this app's database through a small command-line tool. The app stores it, searches it, and (soon) shows it on a Leadline-style funnel/board.
@@ -118,6 +120,10 @@ estimate based on public Workday, Ashby and Greenhouse documentation.
 2. **Resume generation:** tailored bullets, each citing its evidence.
 3. **More boards:** Workday-style career sites need a different approach and aren't covered yet.
 
----
+## License and credit
+
+Copyright 2026 Karley Browning. Licensed under the [Apache License 2.0](LICENSE).
+
+You are welcome to use, modify and redistribute this project, commercially or not. If you share a copy or a modified version, keep the [NOTICE](NOTICE) file and the copyright line, which credit the original author. If it helps you, I'd love to hear about it: [karleybrowning.io](https://karleybrowning.io).
 
 Built by Karley Browning · [karleybrowning.io](https://karleybrowning.io)

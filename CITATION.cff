@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use or build on this software, please credit it as below."
+title: "Career Intelligence Engine"
+abstract: "A local evidence database and job-fit board: every resume claim traces back to a quoted source."
+type: software
+authors:
+  - given-names: Karley
+    family-names: Browning
+    website: "https://karleybrowning.io"
+repository-code: "https://github.com/karleybrowning/career-intelligence-engine"
+url: "https://karleybrowning.io"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-17
